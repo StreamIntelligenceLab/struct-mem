@@ -38,14 +38,6 @@ Then in your `Cargo.toml`:
 struct_mem = { path = "../struct-mem/struct_mem" }
 ```
 
-### Option 3 `cargo install`
-
-cargo-install - Build and install a Rust binary:
-
-```bash
-cargo-install --git https://github.com/StreamIntelligenceLab/struct-mem
-```
-
 ## Usage
 
 ### Basic Example
