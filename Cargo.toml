@@ -1,0 +1,4 @@
+[workspace]
+members = ["struct_mem", "struct_mem_derive"]
+resolver = "2"
+

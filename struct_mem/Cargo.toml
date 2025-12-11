@@ -1,0 +1,13 @@
+[package]
+name = "struct_mem"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Lightweight struct memory reporting (stack + approximate deep heap) with derive macros"
+
+[dependencies]
+struct_mem_derive = { version = "0.1.0", path = "../struct_mem_derive" }
+
+[[example]]
+name = "basic_test"
+path = "examples/basic.rs"
