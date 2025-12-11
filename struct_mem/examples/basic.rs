@@ -1,4 +1,3 @@
-// examples/basic.rs or in your main.rs
 use struct_mem::{DeepMem, MemTree, StructMem, report_deep, report_stack, report_tree, track_deep};
 
 #[derive(StructMem, DeepMem, MemTree)]
